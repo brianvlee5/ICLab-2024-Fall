@@ -1,0 +1,2 @@
+TESTBED.v
+../04_MEM/MEM_GRAY_256_24.v
